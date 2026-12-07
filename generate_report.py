@@ -16,7 +16,7 @@ small = ParagraphStyle("small", parent=body, fontSize=7.5, leading=9.5)
 mono = ParagraphStyle("mono", parent=body, fontName="Courier", fontSize=7.5, leading=9, backColor=colors.HexColor("#F3F4F6"), borderPadding=5)
 
 story = [Paragraph("124140185_TUGAS4_PEMWEB", title), Paragraph("Laporan Tugas Minggu 13 - AI pada Aplikasi Web", sub), HRFlowable(width="100%", thickness=1, color=colors.HexColor("#17365D")), Spacer(1, 7)]
-info = [["Nama", "Samuel Purba"], ["NIM", "124140185"], ["Kelas", "RA"], ["Tema UTS", "Destinasi Wisata Lampung"], ["Repository", "https://github.com/S4MPU2/Tugas-PAW-13-Samuel-Purba"], ["Commit kode", "Akan dicantumkan setelah push repository"]]
+info = [["Nama", "Samuel Purba"], ["NIM", "124140185"], ["Kelas", "RA"], ["Tema UTS", "Destinasi Wisata Lampung"], ["Repository", "https://github.com/S4MPU2/Tugas-PAW-13-Samuel-Purba"], ["Commit kode", "https://github.com/S4MPU2/Tugas-PAW-13-Samuel-Purba/commit/8c1738d"]]
 t = Table(info, colWidths=[3.8*cm, 12.7*cm])
 t.setStyle(TableStyle([("FONTNAME", (0,0), (0,-1), "Helvetica-Bold"), ("FONTSIZE", (0,0), (-1,-1), 8), ("VALIGN", (0,0), (-1,-1), "TOP"), ("BOTTOMPADDING", (0,0), (-1,-1), 4), ("LINEBELOW", (0,0), (-1,-1), .3, colors.lightgrey)]))
 story += [t, Spacer(1, 5)]
